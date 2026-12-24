@@ -19,7 +19,7 @@ How to run
 - Open the notebook in Google Colab (Colab badge included in the notebook) or run locally with Jupyter Lab/Notebook.
 
 Citation
-If you use the notebook or the models derived from it, please cite the paper above (DOI: 10.1016/j/fsir.2023.100317).
+If you use the notebook or the models derived from it, please cite the paper above (DOI: 10.1016/j.fsir.2023.100317).
 
 License
 See `LICENSE` for licensing details (MIT).
